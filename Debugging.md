@@ -1,6 +1,6 @@
 # Debugging issues
 
-You can pass additional flags to Closure compiler: `--debug --formatting PRETTY_PRINT`. The example uses a `closure-debug` script in the [package.json](https://github.com/alexeagle/closure-compiler-angular-bundling/blob/master/package.json). This will make the file much larger, but the output will be readable and the renamed properties and variables are not mangled. First, check if your issue is still reproducible with these flags.
+You can pass additional flags to Closure compiler: `--debug --formatting PRETTY_PRINT`. The example uses a `closure-debug` script in the [package.json](https://github.com/angular/closure-demo/blob/master/package.json). This will make the file much larger, but the output will be readable and the renamed properties and variables are not mangled. First, check if your issue is still reproducible with these flags.
 
 1. If the issue is reproducible, you can set breakpoints and debug inside the generated bundle.
 
