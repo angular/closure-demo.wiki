@@ -21,7 +21,7 @@ We'll store command-line flags in the `closure.conf` file. These flags are docum
 $ java -jar node_modules/google-closure-compiler/compiler.jar --help
 ```
 
-The full set of required options is in the example [closure.conf](https://github.com/alexeagle/closure-compiler-angular-bundling/blob/master/closure.conf). Below is a description of the options required:
+The full set of required options is in the example [closure.conf](https://github.com/angular/closure-demo/blob/master/closure.conf). Below is a description of the options required:
 
 ## Essential options
 
